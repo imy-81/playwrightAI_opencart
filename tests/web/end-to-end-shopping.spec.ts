@@ -16,7 +16,7 @@ import { ShoppingCartPage } from '../../pages/ShoppingCartPage';
 import { RandomDataUtil } from '../../utils/DataGenerator';
 import { Helper } from '../../utils/Helper';
 
-test('Complete customer shopping journey @master @sanity @regression @web @end-to-end', async ({
+test('Complete customer shopping journey @master @sanity @regression @web @e2e', async ({
     homePage,
 }) => {
     const customer = RandomDataUtil.generateCustomerRegistrationPayload();
